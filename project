@@ -1,0 +1,14 @@
+from tkinter import *
+
+root = Tk()
+mybutton = Button(root, text="my button", fg="black", bg="pink").pack()
+mylabel = Label(root, text="my label")
+mylabel.pack()
+mylabel.config(bg="yelllow")
+myentry = Entry(root, width=20).pack()
+mytext = Text(root, width=20, height=10).pack()
+mygroup = StringVar()
+myoption1 = Radiobutton(root, text="choice 1", variable=mygroup, value="choice1").pack()
+myoption2 = Radiobutton(root, text="choice 2", variable=mygroup, value="choice2").pack()
+mycheckbox = Checkbutton(root, text="choice").pack()
+root.mainloop()
